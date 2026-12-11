@@ -1,6 +1,9 @@
 # Source 1 games on Linux
 
 ### For base Fedora or something
+
+![caution] this is for Fedora 44 or earlier idk bcs when i tried on Fedora 45 it didnt do this idk
+
 To fix the SELinux thing while running a Source 1 game, run this command in the terminal listed here and in this screenshot.<br>
 <img width="721" height="106" alt="image" src="https://github.com/user-attachments/assets/730fd143-36fa-48c2-8a6a-f8587e020ac1" /><br>
 `sudo ausearch -c 'hl2_linux' --raw | audit2allow -M my-hl2linux`
